@@ -1,0 +1,53 @@
+# Build directories
+Builds/*
+!Builds/.gitkeep
+
+# macOS specific
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+*.xcworkspace/xcuserdata/
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/xcuserdata/
+*.xcuserdatad
+*.xcuserstate
+project.xcworkspace/xcuserdata/
+build/
+*.hmap
+
+# Visual Studio
+.vs/
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Linux Makefile
+*.o
+*.a
+*.so
+Makefile
+*.d
+
+# JUCE specific
+JuceLibraryCode/
+JuceLibraryCodeTemp/
+
+# IDE files
+.idea/
+*.swp
+*.swo
+*~
+
+# Audio files (optional - comment if you want to keep them)
+*.wav
+*.mp3
+*.aif
+*.flac
+
